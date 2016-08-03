@@ -14,13 +14,15 @@ In order to install the utility, just clone the GitHub repository locally.
 
     git clone https://github.com/rashley2712/hagrid
 
-You will also need to ensure that the executable Python script `processIPHAS.py` is in the $PATH somewhere. What I usually do is create a symbolic link to this file from a directory that is already in the $PATH, for example:
+The git repository includes a sample input image `r379556-2.fits.fz` and also a sample script `sample.script`. So your first test on install would be to `cd hagrid` and then run `./hagrid.py sample.script`. This script will proceed to pull out the top 50 Halpha sources and the bottom 50 sky pointings for this CCD image. 
+
+Generally, it is a good idea to ensure that the executable Python script `hagrid.py` is in the $PATH somewhere. What I usually do is create a symbolic link to this file from a directory that is already in the $PATH, for example:
 
     ln -s /home/[username]/code/hagrid/hagrid.py /home/[username]/bin/hagrid
 
 This means I can start the utility by typing `hagrid` from the shell.
 
-When you run the IPHAS utility you should get a prompt ready to take the first command: 
+When you run the `hagrid` utility you should get a prompt ready to take the first command: 
 
     $ hagrid
     Initialising an empty IPHAS data class
@@ -45,4 +47,4 @@ We haven't tested various versions of each library yet, but we can confirm that 
     Python Image Library (PIL): 1.1.7
     Astroquery: 0.3.1    
 
-Now that the tool is installed, the next thing is to try working through an example with it. You can find a worked example on the [Sample](https://github.com/rashley2712/IPHAS/wiki/Sample-run) page.
+Now that the tool is installed, the next thing is to try working through an example with it. You can find a worked example on the [Sample](https://github.com/rashley2712/IPHAS/wiki/Sample-run) (link needs to be updated) page.
