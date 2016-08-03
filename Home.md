@@ -22,9 +22,9 @@ This means I can start the utility by typing `hagrid` from the shell.
 
 When you run the IPHAS utility you should get a prompt ready to take the first command: 
 
-    $ iphas
+    $ hagrid
     Initialising an empty IPHAS data class
-    iphas> 
+    hagrid> 
  
 
 ## Dependencies
