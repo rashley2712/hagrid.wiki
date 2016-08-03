@@ -16,7 +16,7 @@ In order to install the utility, just clone the GitHub repository locally.
 
 You will also need to ensure that the executable Python script `processIPHAS.py` is in the $PATH somewhere. What I usually do is create a symbolic link to this file from a directory that is already in the $PATH, for example:
 
-    ln -s /home/[username]/code/hagrid/processIPHAS.py /home/[username]/bin/hagrid
+    ln -s /home/[username]/code/hagrid/hagrid.py /home/[username]/bin/hagrid
 
 This means I can start the utility by typing `hagrid` from the shell.
 
