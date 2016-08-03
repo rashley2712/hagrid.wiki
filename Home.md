@@ -6,7 +6,7 @@ You can find the most recent presentation discussing the aims and the status of 
 
 #About the utility
 
-The utility package on this GitHub page is a small command-line utility that allows you to load individual CCD images from the IPHAS survey archive, perform some processing on them and then dump the results to disk. It is written in Python 2.7 (it does *not* work in Python 3 yet).  
+The utility package on this GitHub page is called `hagrid` and is a small command-line utility that allows you to load individual CCD images from the IPHAS survey archive, perform some processing on them and then dump the results to disk. It is written in Python 2.7 (it does *not* work in Python 3 yet).  
 
 #Installation
 
