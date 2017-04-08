@@ -14,7 +14,7 @@ In order to install the utility, just clone the GitHub repository locally.
 
     git clone https://github.com/rashley2712/hagrid
 
-The git repository includes a sample input image `r379556-2.fits.fz` and also a sample script `sample.script`. So your first test on install would be to `cd hagrid` and then run `./hagrid.py sample.script`. This script will proceed to pull out the top 50 Halpha sources and the bottom 50 sky pointings for this CCD image. 
+The git repository includes a sample input image `r379556-2.fits.fz` and also a sample script `sample.script`. So your first test after installing should be to `cd hagrid` and then run `./hagrid.py sample.script`. The script will proceed to pull out the top 50 Halpha sources and the bottom 50 sky pointings for this CCD image. 
 
 Generally, it is a good idea to ensure that the executable Python script `hagrid.py` is in the $PATH somewhere. What I usually do is create a symbolic link to this file from a directory that is already in the $PATH, for example:
 
