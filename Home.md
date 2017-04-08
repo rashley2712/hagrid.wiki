@@ -41,10 +41,10 @@ The IPHAS utility uses several Python libraries. You will need to make sure the 
 
 We haven't tested various versions of each library yet, but we can confirm that the following combination works: 
     
-    Astropy: 1.1.dev12206
-    Numpy: 1.9.1
+    Astropy: 1.3
+    Numpy: 1.12.0
     Matplotlib: 1.3.1
     Python Image Library (PIL): 1.1.7
-    Astroquery: 0.3.1    
+    Astroquery: 0.3.1
 
 Now that the tool is installed, the next thing is to try working through an example with it. You can find a worked example on the [Sample run](https://github.com/rashley2712/IPHAS/wiki/Sample-run) page.
