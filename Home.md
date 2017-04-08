@@ -1,14 +1,14 @@
-#Welcome to the *HAGRID* wiki!
+# Welcome to the *HAGRID* wiki!
 
 Here you will find instructions on how to install and use the `hagrid` image processing utility that was designed to find Ha nebulosities for use in determining pointing for the WEAVE, the new wide-field fibre-fed spectroscopy facility for the prime focus of the 4.2m William Herschel Telescope.
 
 You can find the most recent presentation discussing the aims and the status of the project by visiting [WEAVE-IPHAS project status](http://tinyurl.com/weaveiphas). 
 
-#About the utility
+# About the utility
 
 The utility package on this GitHub page is called `hagrid` and is a small command-line utility that allows you to load individual CCD images from the IPHAS survey archive, perform some processing on them and then dump the results to disk. It is written in Python 2.7 (it does *not* work in Python 3 yet).  
 
-#Installation
+# Installation
 
 In order to install the utility, just clone the GitHub repository locally. 
 
