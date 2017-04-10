@@ -47,4 +47,4 @@ We haven't tested various versions of each library yet, but we can confirm that 
     Python Image Library (PIL): 1.1.7
     Astroquery: 0.3.1
 
-Now that the tool is installed, the next thing is to try working through an example with it. You can find a worked example on the [Sample run](https://github.com/rashley2712/IPHAS/wiki/Sample-run) page.
+Now that the tool is installed, the next thing is to try working through an example with it. You can find a worked example on the [tutorial](https://github.com/rashley2712/hagrid/wiki/Tutorial) page.
