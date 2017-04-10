@@ -1,6 +1,6 @@
 # Welcome to the `hagrid` wiki!
 
-Here you will find instructions on how to install and use the `hagrid` image processing utility that was designed to find H\alpha nebulosities for use in determining pointing for the WEAVE, the new wide-field fibre-fed spectroscopy facility for the prime focus of the 4.2m William Herschel Telescope.
+Here you will find instructions on how to install and use the `hagrid` image processing utility that was designed to find $H\alpha$ nebulosities for use in determining pointing for the WEAVE, the new wide-field fibre-fed spectroscopy facility for the prime focus of the 4.2m William Herschel Telescope.
 
 You can find the most recent presentation discussing the aims and the status of the project by visiting [WEAVE-IPHAS project status](http://tinyurl.com/weaveiphas). There is also a presentation that summarises the aims and progress of the project that was presented at the WEAVE All-Hands meeting in Cambridge, December 2016.  [WEAVE hagrid presentation](http://tinyurl.com/weavehagrid)
 
