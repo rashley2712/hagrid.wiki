@@ -26,7 +26,7 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
     `get cat usno` 
 
-The USNO-2 catalogue will now be loaded. The utility first looks for a cached version of this catalogue (for this CCD), using the filename `r570144-1_usno_cache.fits`. If it cannot find it, it then goes to Vizier to fetch the results, using the Astroquery library. The default directory for the cached catalogs is `/tmp/hagrid_cache` but this can be changed using the `set cachedir [path]` command.
+The USNO-2 catalogue will now be loaded. The utility first looks for a cached version of this catalogue (for this CCD), using the filename `r[run-number]-[CCD-number]_[cat]_cache.fits` for example, `r543993-1_usno_cache.fits`. If it cannot find it, it then goes to Vizier to fetch the results, using the Astroquery library. The default directory for the cached catalogs is `/tmp/hagrid_cache` but this can be changed using the `set cachedir [path]` command.
 
 > The get cat command will then try to save a cached version of the catalogue to the cache directory. The default directory for a cache file is in your local `/tmp` directory, in a sub-directory called `/tmp/hagrid`. 
 
