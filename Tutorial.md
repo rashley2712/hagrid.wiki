@@ -56,7 +56,7 @@ The tool then automatically strips out any sources returned that fall outside of
 
     <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_masked_zoom.png" alt="Zoom in on the masked image." width="300"></p>
 
-18. We can define the Superpixel size using `set superpixelsize [n]`. For example, let's try 25x25, `set superpixelsize 25`. 
+18. We can define the superpixel size using `set superpixelsize [n]`. For example, let's try 25x25, `set superpixelsize 25`. 
 
 19. Now make the superpixels. `make pixels`. 
 
@@ -74,8 +74,12 @@ The tool then automatically strips out any sources returned that fall outside of
 
     <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_toppointings.png" alt="Top pointing for this CCD." width="300"></p>
 
-22. Dumping these pointings and their meta-data to disk is the next step of this algorithm which will be included in the next version of this tool. 
+22. Now that we have the pointings for this CCD we can dump these to disk. We will use the `dump` command for this. 
 
-23. All of the above can be scripted. See the Wiki page on [scripting the IPHAS tool](https://github.com/rashley2712/IPHAS/wiki/Scripting).
+23. In order to dump the current image to disk as a PNG file, type the command `dump image [filename].png`.
+
+24. To dump a pointing list to disk, you can type `dump [object_name] [filename] [format]`. So, for example, to dump the top_pointings to disk as a FITS file, type `dump top_pointings top_sources.fits fits`. 
+
+25. All of the above can be scripted. See the Wiki page on [scripting the IPHAS tool](https://github.com/rashley2712/hagrid/wiki/Scripting).
 
 
