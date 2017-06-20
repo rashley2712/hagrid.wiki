@@ -4,7 +4,7 @@ Here you will find instructions on how to install and use the `hagrid` image pro
 
 You can find the most recent presentation discussing the aims and the status of the project by visiting [WEAVE-IPHAS project status](http://tinyurl.com/weaveiphas). There is also a presentation that summarises the aims and progress of the project that was presented at the WEAVE All-Hands meeting in Cambridge, December 2016.  [WEAVE hagrid presentation](http://tinyurl.com/weavehagrid)
 
-# Hagrid's method
+# `hagrid`'s method
 The `hagrid` utility uses a fairly simple brute force process to try to identify the Halpha regions within IPHAS images. Certain assumptions are made and simple algorithms followed. For a description of the method behind `hagrid`, visit the [Approach](https://github.com/rashley2712/hagrid/wiki/Approach) page.
 
 # About the utility
