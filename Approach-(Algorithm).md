@@ -8,3 +8,10 @@ The expected input to `hagrid` is a simple a 'region of the sky'. For the purpos
 
 # Component images
 While the input and output of the process involves WEAVE pointings which cover PI degrees^2 of sky, the algorithm operates on individual IPHAS images which only cover 22x11 arcminutes^2. This means that, for every input WEAVE pointing, there are several hundred images which need to be processed by `hagrid` to return the final pointing catalogue for WEAVE. In order to determine which images are relevant to the WEAVE input, `hagrid` has a built-in utility called `generateFileList` which takes an RA, DEC, radius and returns a list of all of the IPHAS images that are in the DR2 database that have centres within the specified area. This is then passed to the main `hagrid` process which works through each image *independently* in order to produce a set of Halpha and sky pointings per image. Once *all* of the relevant images have been processed, the resulting sets of pointings are merged together to create a master list of pointings for the WEAVE input. 
+
+# IPHAS image processing
+
+## Loading the image
+The `generateFileList` utility will create a list of input images that need to be processed for the given WEAVE input pointing. The `hagrid` utility will process each one of these in turn. The first stage is to load the image. The optimal configuration will have an archive of all of the IPHAS images stored locally. This is an archive of nearly 2 terabytes. If this is not available, the `hagrid` tool is able to resort to the IPHAS web site to download the image (via HTTP protocol) although this is probably not recommended for intensive use of the tool. 
+    Note about caching: IPHAS resources that are not stored locally are usually cached by the `hagrid` tool. This includes the IPHAS images as well as star catalogue info that is originally fetched from the Vizier service. Where this cache is stored is configurable in the `hagrid` setup. 
+
