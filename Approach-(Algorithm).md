@@ -12,7 +12,11 @@ At a high level, the approach can be defined as follows:
 1. Load each image in turn...
 1. Load DR2 catalogue of point sources for this image.
 1. Load a bright star point source catalog for this image. 
-
+1. Use these two catalogue to create a star mask for this image, effectively masking out all star sources from the image, leaving on the diffuse background. 
+1. Apply the mask to the image, removing the stars. 
+1. Divide the image up into superpixels (typically 25x25 pixels).
+1. In each superpixel, compute the mean pixel ADU count, the peak ADU count and the variance per pixel. Making sure that masked pixels are excluded from this calculation. 
+1. Rank all of the superpixel in order of decreasing mean pixel value. 
 
 # Component images
 While the input and output of the process involves WEAVE pointings which cover PI degrees^2 of sky, the algorithm operates on individual IPHAS images which only cover 22x11 arcminutes^2. This means that, for every input WEAVE pointing, there are several hundred images which need to be processed by `hagrid` to return the final pointing catalogue for WEAVE. In order to determine which images are relevant to the WEAVE input, `hagrid` has a built-in utility called `generateFileList` which takes an RA, DEC, radius and returns a list of all of the IPHAS images that are in the DR2 database that have centres within the specified area. This is then passed to the main `hagrid` process which works through each image *independently* in order to produce a set of Halpha and sky pointings per image. Once *all* of the relevant images have been processed, the resulting sets of pointings are merged together to create a master list of pointings for the WEAVE input. 
