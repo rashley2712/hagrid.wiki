@@ -13,5 +13,6 @@ While the input and output of the process involves WEAVE pointings which cover P
 
 ## Loading the image
 The `generateFileList` utility will create a list of input images that need to be processed for the given WEAVE input pointing. The `hagrid` utility will process each one of these in turn. The first stage is to load the image. The optimal configuration will have an archive of all of the IPHAS images stored locally. This is an archive of nearly 2 terabytes. If this is not available, the `hagrid` tool is able to resort to the IPHAS web site to download the image (via HTTP protocol) although this is probably not recommended for intensive use of the tool. 
-    Note about caching: IPHAS resources that are not stored locally are usually cached by the `hagrid` tool. This includes the IPHAS images as well as star catalogue info that is originally fetched from the Vizier service. Where this cache is stored is configurable in the `hagrid` setup. 
+    
+**Note about caching:** *IPHAS resources that are not stored locally are usually cached by the `hagrid` tool. This includes the IPHAS images as well as star catalogue info that is originally fetched from the Vizier service. Where this cache is stored is configurable in the `hagrid` setup.*
 
