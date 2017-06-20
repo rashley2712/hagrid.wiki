@@ -6,6 +6,14 @@ The expected input to `hagrid` is a simple a 'region of the sky'. For the purpos
 * Output (RA, DEC of Halpha bright regions) X 700  
 * Output (RA, DEC of low luminosity (sky) region) x 50
 
+At a high level, the approach can be defined as follows:
+
+1. Determine which component IPHAS images contribute to the area defined in the input WEAVE pointing. 
+1. Load each image in turn...
+1. Load DR2 catalogue of point sources for this image.
+1. Load a bright star point source catalog for this image. 
+
+
 # Component images
 While the input and output of the process involves WEAVE pointings which cover PI degrees^2 of sky, the algorithm operates on individual IPHAS images which only cover 22x11 arcminutes^2. This means that, for every input WEAVE pointing, there are several hundred images which need to be processed by `hagrid` to return the final pointing catalogue for WEAVE. In order to determine which images are relevant to the WEAVE input, `hagrid` has a built-in utility called `generateFileList` which takes an RA, DEC, radius and returns a list of all of the IPHAS images that are in the DR2 database that have centres within the specified area. This is then passed to the main `hagrid` process which works through each image *independently* in order to produce a set of Halpha and sky pointings per image. Once *all* of the relevant images have been processed, the resulting sets of pointings are merged together to create a master list of pointings for the WEAVE input. 
 
@@ -16,3 +24,8 @@ The `generateFileList` utility will create a list of input images that need to b
     
 **Note about caching:** *IPHAS resources that are not stored locally are usually cached by the `hagrid` tool. This includes the IPHAS images as well as star catalogue info that is originally fetched from the Vizier service. Where this cache is stored is configurable in the `hagrid` setup.*
 
+## Plotting the image
+Although this is not strictly necessary as part of the algorithm, the next step is to plot the image on the local screen. This is helpful in diagnosing if the algorithm is working well when, later, the resulting catalogue is over plotted on the original image. 
+
+## Loading star catalogues
+An important step 
