@@ -9,9 +9,9 @@ The expected input to `hagrid` is a simple a 'region of the sky'. For the purpos
 At a high level, the approach can be defined as follows:
 
 1. Determine which component IPHAS images contribute to the area defined in the input WEAVE pointing. 
-1. Load each image in turn...
-1. Load DR2 catalogue of point sources for this image.
-1. Load a bright star point source catalog for this image. 
+1. Load each image, and for each image in turn...
+1.1 Load DR2 catalogue of point sources for this image.
+1.1 Load a bright star point source catalog for this image. 
 1. Use these two catalogue to create a star mask for this image, effectively masking out all star sources from the image, leaving on the diffuse background. 
 1. Apply the mask to the image, removing the stars. 
 1. Divide the image up into superpixels (typically 25x25 pixels).
