@@ -22,7 +22,8 @@ At a high level, the approach can be defined as follows:
     1. Now move up the list from the bottom (the lowest mean value superpixels). 
     1. Choose 7 of these ensuring that they are all separated by a minimum of several arcminutes. 
     1. Store these a 'sky pointings' 
-1. Once all of the images are process like this, run through all of the 
+1. Once all of the images are process like this, run through all of the saved catalogues and merge them into one, trimming excess sources. 
+1. There is now one merged catalogue for H-alpha pointings and another for 'sky' pointings. These can be used as input to the WEAVE fibre optimisation procedure. 
 
 # Component images
 While the input and output of the process involves WEAVE pointings which cover PI degrees^2 of sky, the algorithm operates on individual IPHAS images which only cover 22x11 arcminutes^2. This means that, for every input WEAVE pointing, there are several hundred images which need to be processed by `hagrid` to return the final pointing catalogue for WEAVE. In order to determine which images are relevant to the WEAVE input, `hagrid` has a built-in utility called `generateFileList` which takes an RA, DEC, radius and returns a list of all of the IPHAS images that are in the DR2 database that have centres within the specified area. This is then passed to the main `hagrid` process which works through each image *independently* in order to produce a set of Halpha and sky pointings per image. Once *all* of the relevant images have been processed, the resulting sets of pointings are merged together to create a master list of pointings for the WEAVE input. 
