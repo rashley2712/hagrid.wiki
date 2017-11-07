@@ -20,7 +20,6 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 8. To see the image, use the command `draw original`. The CCD will now be displayed in a Matplotlib window. The default size for this window is 8in high (images are display in portrait mode). You can adjust the plot window size by using the `set plotwindowsize [x]` which will set the plot window size to [x] inches in height. 
 
-![Displaying the CCD image](https://raw.githubusercontent.com/rashley2712/blobs/master/iphas_original.png)
     <p align="center"><img src="https://raw.githubusercontent.com/rashley2712/blobs/master/iphas_original.png" alt="Matplotlib window showing CCD image." width="300"></p>
 
 9. Now let's load a catalogue containing sources of bright stars. The `hagrid` code is written such that it is possible to easily add new catalogue sources by specifying some basic parameters. At the moment, this functionality is not exposed in a configuration file, but it will be in a future version. To load the catalogue we need to specify the catalogue name. You can see a list of (potentially) available catalogues (at Vizier) by typing `cats`. Give the `cats` command a few seconds to run.... it is making an online query to the Vizier web service. Also note that we need to have a position on the sky before issuing this command. This position will be chosen as the center of the CCD image you have already loaded. Therefore, if you issue this command before an image is loaded, the command will fail. 
@@ -37,7 +36,7 @@ The tool then automatically strips out any sources returned that fall outside of
 
 11. Plot the catalog on the CCD image preview, `plot cat usno`.
 
-    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_usno.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
+    <p align="center"><img src="https://raw.githubusercontent.com/rashley2712/blobs/master/iphas_usno.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
 
 12. Before loading the DR2 catalogue, we need to make sure that we are going to query Vizier to a deep enough magnitude. Let's set the magnitude limit. `set maglimit 22`. 
 
@@ -45,23 +44,23 @@ The tool then automatically strips out any sources returned that fall outside of
 
 14. The next step is to create an image mask to apply to the original image that will mask out all of the stars (or point sources). First build a mask of all of the USNO sources, `mask usno`. 
 
-    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_usno_mask.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
+    <p align="center"><img src="https://raw.githubusercontent.com/rashley2712/blobs/master/iphas_usno_mask.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
 
 15. Also create a mask for the DR2 sources, `mask dr2`. 
 
 16. It is a good idea to mask out the border areas of the CCD. At the moment the default width is 50 pixels, but this will be configurable soon. `mask border`
 
-    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_border.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
+    <p align="center"><img src="https://raw.githubusercontent.com/rashley2712/blobs/master/iphas_border.png" alt="Matplotlib window showing CCD image with USNO catalogue plotted." width="300"></p>
 
 17. We can now apply the mask to our original image. `apply`
 
-    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_masked_zoom.png" alt="Zoom in on the masked image." width="300"></p>
+    <p align="center"><img src="https://raw.githubusercontent.com/rashley2712/blobs/master/iphas_masked_zoom.png" alt="Zoom in on the masked image." width="300"></p>
 
 18. We can define the superpixel size using `set superpixelsize [n]`. For example, let's try 25x25, `set superpixelsize 25`. 
 
 19. Now make the superpixels. `make pixels`. 
 
-    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_superpixels.png" alt="Superpixels shown as a grid.." width="300"></p>
+    <p align="center"><img src="https://raw.githubusercontent.com/rashley2712/blobs/master/iphas_superpixels.png" alt="Superpixels shown as a grid.." width="300"></p>
 
 20. Now we can fetch the top pointings and place them in a stored object. For this we use the command, `get pointings [n] [stored_object]`, where `[n]` is the number of pointings we want. For top pointings make `n` a positive number and for bottom pointings a negative number. `[stored_object]` is the name of the object that we want to store the pointings in for later use. 
 
@@ -73,7 +72,7 @@ The tool then automatically strips out any sources returned that fall outside of
 
 21. Now we can plot those top pointing. `plot object top_pointings`. 
 
-    <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_toppointings.png" alt="Top pointing for this CCD." width="300"></p>
+    <p align="center"><img src="https://raw.githubusercontent.com/rashley2712/blobs/master/iphas_toppointings.png" alt="Top pointing for this CCD." width="300"></p>
 
 22. Now that we have the pointings for this CCD we can dump these to disk. We will use the `dump` command for this. 
 
