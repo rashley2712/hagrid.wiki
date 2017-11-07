@@ -24,8 +24,8 @@ The command `load cat [catalogue]` will load a catalogue into `hagrid`. Source c
 
 Load both catalogues with the following commands.
 
-    load cat dr2
-    load cat usno
+    get cat dr2
+    get cat usno
 
 ## Masking the stars
 The formula we use to mask a star depends on its magnitude. 
