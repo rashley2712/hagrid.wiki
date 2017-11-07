@@ -5,6 +5,10 @@ The `generateFileList` utility will create a list of input images that need to b
     
 **Note about caching:** *IPHAS resources that are not stored locally are usually cached by the `hagrid` tool. This includes the IPHAS images as well as star catalogue info that is originally fetched from the Vizier service. Where this cache is stored is configurable in the `hagrid` setup.  By default this is the `/tmp/hagrid` directory.*
 
+Load the image with the command `load [imagename]`. For example:
+
+    load r364584-1.fits.fz
+
 ## Plotting the image
 Although this is not strictly necessary as part of the algorithm, the next step is to plot the image on the local screen. This is helpful in diagnosing if the algorithm is working well when, later, the resulting catalogue is over plotted on the original image.
 Plot the image with the command:
