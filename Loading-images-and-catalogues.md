@@ -13,6 +13,11 @@ This is an important step to ensure that we exclude the stars and other point so
 
 The command `load cat [catalogue]` will load a catalogue into `hagrid`. Source catalogues are configurable in the software, but at the moment, two catalogues are available. These are the `dr2` catalogue that contains a list of all of the sources detected by the IPHAS project and described at [IPHAS DR2](http://www.iphas.org/dr2/). The other catalogue is the USNO guide star catalogue containing 526,280,881 sources and described in [Monet et al 1998](http://adsabs.harvard.edu/abs/1998AAS...19312003M). 
 
+Load both catalogues with the following commands.
+
+    load cat dr2
+    load cat usno
+
 ## Masking the stars
 The formula we use to mask a star depends on its magnitude. 
 
