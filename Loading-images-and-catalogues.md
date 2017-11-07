@@ -27,6 +27,11 @@ Load both catalogues with the following commands.
     get cat dr2
     get cat usno
 
+Now that both catagues are loaded they can be plotted on the image using:
+
+    plot cat dr2
+    plot cat usno
+
 ## Masking the stars
 The formula we use to mask a star depends on its magnitude. 
 
