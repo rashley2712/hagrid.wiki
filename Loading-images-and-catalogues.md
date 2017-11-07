@@ -1,0 +1,32 @@
+# IPHAS image processing
+
+## Loading the image
+The `generateFileList` utility will create a list of input images that need to be processed for the given WEAVE input pointing. The `hagrid` utility will process each one of these in turn. The first stage is to load the image. The optimal configuration will have an archive of all of the IPHAS images stored locally. This is an archive of nearly 2 terabytes. If this is not available, the `hagrid` tool is able to resort to the IPHAS web site to download the image (via HTTP protocol) although this is probably not recommended for intensive use of the tool. 
+    
+**Note about caching:** *IPHAS resources that are not stored locally are usually cached by the `hagrid` tool. This includes the IPHAS images as well as star catalogue info that is originally fetched from the Vizier service. Where this cache is stored is configurable in the `hagrid` setup.  By default this is the `/tmp/hagrid` directory.*
+
+## Plotting the image
+Although this is not strictly necessary as part of the algorithm, the next step is to plot the image on the local screen. This is helpful in diagnosing if the algorithm is working well when, later, the resulting catalogue is over plotted on the original image. ![Displaying the CCD image](https://raw.githubusercontent.com/rashley2712/blobs/master/original_Ha.png)
+
+## Loading star catalogues
+This is an important step to ensure that we exclude the stars and other point sources from our analysis of the H-alpha image. We want to examine only the background. In order to do this we load two star catalogues from the online Vizier service. The first is a known guide star catalogue USNO. This will give us locations and magnitudes of the brightest stars in the field (down to about 12th magnitude). Brighter stars will contribute a physically larger halo to the image which we need to block out. 
+
+The formula we use to mask a star depends on its magnitude. 
+
+    r = 0
+    if catalogName=='dr2':
+	if CCDseeing!=0:
+	   r = 3.0 * 1.5 * CCDseeing
+	else:
+	    r = 3.0 * 1.5 * object['pixelFWHM'] 
+    else:
+	if object['mag']>12:
+	    r = 40*math.exp((-object['mag']+12)/4)
+	elif object['mag']<8:
+	    r = 250
+	    if object['mag']<7:
+		r = 350
+	    else: 
+	        r = 50
+						
+	return r
