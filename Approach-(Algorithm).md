@@ -61,7 +61,9 @@ The formula we use to mask a star depends on its magnitude.
 						
 	return r
 
+## Generating the superpixels
+Once the original image has been suitably masked, which means masking out all of the stellar sources and the bad pixels (as described above), then we can proceed with generating the superpixels. Note that it is possible to generate superpixels without performing the masking, but this will lead to contamination of stellar sources into the Ha bright regions. 
 
 ## Finding the peak within a superpixel
-The Ha peak value returned is now the mean value of a 3x3 pixel region around the (x,y) position of the peak value. Note that masked pixels and pixels off the edge of the superpixel are ignored in this calculation. In other words, a peak that is located at the border of the superpixel will have fewer neighbouring pixels contributing to the mean. And it is possible that the mean value will be the same as the peak value itself. 
+The Ha peak value returned the mean value of a 3x3 pixel region around the (x,y) position of the peak value. Note that masked pixels and pixels off the edge of the superpixel are ignored in this calculation. In other words, a peak that is located at the border of the superpixel will have fewer neighbouring pixels contributing to the mean. And it is possible that the mean value will be the same as the peak value itself. 
 
