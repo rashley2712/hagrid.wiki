@@ -20,6 +20,7 @@ This page describes an example run through of the IPHAS utility, highlighting so
 
 8. To see the image, use the command `draw original`. The CCD will now be displayed in a Matplotlib window. The default size for this window is 8in high (images are display in portrait mode). You can adjust the plot window size by using the `set plotwindowsize [x]` which will set the plot window size to [x] inches in height. 
 
+![Displaying the CCD image](https://raw.githubusercontent.com/rashley2712/blobs/master/iphas_original.png)
     <p align="center"><img src="http://www.ing.iac.es/~rashley/images/iphas_original.png" alt="Matplotlib window showing CCD image." width="300"></p>
 
 9. Now let's load a catalogue containing sources of bright stars. The `hagrid` code is written such that it is possible to easily add new catalogue sources by specifying some basic parameters. At the moment, this functionality is not exposed in a configuration file, but it will be in a future version. To load the catalogue we need to specify the catalogue name. You can see a list of (potentially) available catalogues (at Vizier) by typing `cats`. Give the `cats` command a few seconds to run.... it is making an online query to the Vizier web service. Also note that we need to have a position on the sky before issuing this command. This position will be chosen as the center of the CCD image you have already loaded. Therefore, if you issue this command before an image is loaded, the command will fail. 
