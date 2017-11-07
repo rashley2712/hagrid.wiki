@@ -6,7 +6,7 @@ The `generateFileList` utility will create a list of input images that need to b
 **Note about caching:** *IPHAS resources that are not stored locally are usually cached by the `hagrid` tool. This includes the IPHAS images as well as star catalogue info that is originally fetched from the Vizier service. Where this cache is stored is configurable in the `hagrid` setup.  By default this is the `/tmp/hagrid` directory.*
 
 ## Plotting the image
-Although this is not strictly necessary as part of the algorithm, the next step is to plot the image on the local screen. This is helpful in diagnosing if the algorithm is working well when, later, the resulting catalogue is over plotted on the original image. ![Displaying the CCD image](https://raw.githubusercontent.com/rashley2712/blobs/master/original_Ha.png)
+Although this is not strictly necessary as part of the algorithm, the next step is to plot the image on the local screen. This is helpful in diagnosing if the algorithm is working well when, later, the resulting catalogue is over plotted on the original image. ![Displaying the CCD image](https://raw.githubusercontent.com/rashley2712/blobs/master/original_Ha.png  =250x)
 
 ## Loading star catalogues
 This is an important step to ensure that we exclude the stars and other point sources from our analysis of the H-alpha image. We want to examine only the background. In order to do this we load two star catalogues from the online Vizier service. The first is a known guide star catalogue USNO. This will give us locations and magnitudes of the brightest stars in the field (down to about 12th magnitude). Brighter stars will contribute a physically larger halo to the image which we need to block out. 
