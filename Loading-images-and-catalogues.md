@@ -7,7 +7,7 @@ The `generateFileList` utility will create a list of input images that need to b
 
 Load the image with the command `load [imagename]`. For example:
 
-    load r364584-1.fits.fz
+    load r379556-2.fits.fz
 
 ## Plotting the image
 Although this is not strictly necessary as part of the algorithm, the next step is to plot the image on the local screen. This is helpful in diagnosing if the algorithm is working well when, later, the resulting catalogue is over plotted on the original image.
