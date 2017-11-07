@@ -33,6 +33,7 @@ Now that both catagues are loaded they can be plotted on the image using:
     plot cat usno
 
 <img alt="Displaying the CCD image" src="https://raw.githubusercontent.com/rashley2712/blobs/master/catalogs_plotted.png">
+
 ## Masking the stars
 The formula we use to mask a star depends on its magnitude. 
 
