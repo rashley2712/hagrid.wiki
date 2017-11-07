@@ -11,7 +11,7 @@ Although this is not strictly necessary as part of the algorithm, the next step 
 ## Loading star catalogues
 This is an important step to ensure that we exclude the stars and other point sources from our analysis of the H-alpha image. We want to examine only the background. In order to do this we load two star catalogues from the online Vizier service. The first is a known guide star catalogue USNO. This will give us locations and magnitudes of the brightest stars in the field (down to about 12th magnitude). Brighter stars will contribute a physically larger halo to the image which we need to block out. 
 
-The command `load cat [catalogue]` will load a catalogue into `hagrid`. Source catalogues are configurable in the software, but at the moment, two catalogues are available. These are the `dr2` catalogue that contains a list of all of the sources detected by the IPHAS project and described at [IPHAS DR2](http://www.iphas.org/dr2/). 
+The command `load cat [catalogue]` will load a catalogue into `hagrid`. Source catalogues are configurable in the software, but at the moment, two catalogues are available. These are the `dr2` catalogue that contains a list of all of the sources detected by the IPHAS project and described at [IPHAS DR2](http://www.iphas.org/dr2/). The other catalogue is the USNO guide star catalogue containing 526,280,881 sources and described in [Monet et al 1998](http://adsabs.harvard.edu/abs/1998AAS...19312003M). 
 
 ## Masking the stars
 The formula we use to mask a star depends on its magnitude. 
