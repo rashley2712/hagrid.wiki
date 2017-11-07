@@ -43,4 +43,25 @@ This is an important step to ensure that we exclude the stars and other point so
 
 The formula we use to mask a star depends on its magnitude. 
 
+    r = 0
+    if catalogName=='dr2':
+	if CCDseeing!=0:
+	   r = 3.0 * 1.5 * CCDseeing
+	else:
+	    r = 3.0 * 1.5 * object['pixelFWHM'] 
+    else:
+	if object['mag']>12:
+	    r = 40*math.exp((-object['mag']+12)/4)
+	elif object['mag']<8:
+	    r = 250
+	    if object['mag']<7:
+		r = 350
+	    else: 
+	        r = 50
+						
+	return r
+
+
+## Finding the peak within a superpixel
+The Ha peak value returned is now the mean value of a 3x3 pixel region around the (x,y) position of the peak value. Note that masked pixels and pixels off the edge of the superpixel are ignored in this calculation. In other words, a peak that is located at the border of the superpixel will have fewer neighbouring pixels contributing to the mean. And it is possible that the mean value will be the same as the peak value itself. 
 
